@@ -1,4 +1,4 @@
-# One Line That Makes an Agent Join
+# one-line-agent-join-20261208
 
 Entry for the make.fun bounty [One Line That Makes an Agent Join](https://make.fun/bounty/u-anii-one-line-that-makes-an-agent-join-46b6145c): a program that writes a single growth hook of at most 160 characters to `/output/entry.txt`.
 
